@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register | Chapwa Class 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+<a class="back-home" href="index.html">← Rudi kwenye website</a>
+<main class="auth-card wide">
+<div class="crest small-crest">C<span>25</span></div>
+<h1>Join the <span>Community</span></h1>
+<p class="muted">Jaza taarifa zako. Profile itaonekana baada ya admin kuidhinisha.</p>
+<form id="registerForm" class="form-grid">
+<div class="span-two"><label for="fullName">Jina kamili</label><input id="fullName" required maxlength="70" autocomplete="name"></div>
+<div><label for="email">Email</label><input id="email" type="email" required autocomplete="email"></div>
+<div><label for="phone">Simu (si lazima)</label><input id="phone" type="tel" maxlength="25" autocomplete="tel"></div>
+<div><label for="password">Password (angalau herufi 6)</label><input id="password" type="password" minlength="6" required autocomplete="new-password"></div>
+<div><label for="password2">Rudia password</label><input id="password2" type="password" minlength="6" required autocomplete="new-password"></div>
+<div class="span-two"><label class="check"><input type="checkbox" id="showPassword"> Onyesha password</label></div>
+<div class="span-two"><label for="bio">Unachokumbuka kuhusu Chapwa</label><textarea id="bio" rows="3" maxlength="240"></textarea></div>
+<div class="span-two"><button class="btn gold full" type="submit">Jisajili</button></div>
+</form>
+<p id="message" class="form-message" role="status"></p>
+<p class="auth-switch">Una akaunti? <a href="login.html">Login</a></p>
+</main>
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>

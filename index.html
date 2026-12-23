@@ -1,0 +1,438 @@
+<!DOCTYPE html><html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Chapwa Secondary School Class of 2025 — Form Four Leavers. Umoja Wetu, Kumbukumbu Zetu, Mafanikio Yetu.">  <title>CHAPWA SECONDARY SCHOOL | CLASS OF 2025</title>  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+</head><body><!-- ==================================
+     CHAPWA CINEMATIC INTRO
+=================================== --><div id="chapwaIntro">
+  <div class="intro-content"><div class="intro-logo">C<span>25</span></div>
+
+<p class="intro-small">CHAPWA SECONDARY SCHOOL</p>
+
+<h1>CLASS OF <span>2025</span></h1>
+
+<div class="intro-line"></div>
+
+<p class="intro-motto">
+  Umoja Wetu, Kumbukumbu Zetu,<br>
+  Mafanikio Yetu.
+</p>
+
+<button id="skipIntro">SKIP INTRO →</button>
+
+  </div>  <div class="intro-footer">
+    DETERMINED TO EXCEL
+  </div>
+</div><!-- ==================================
+     HEADER
+=================================== --><header class="topbar">  <a class="brand" href="#home">
+    <span class="brand-mark">C<span>25</span></span>
+    <span>CHAPWA <small>CLASS OF 2025</small></span>
+  </a>  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+    ☰
+  </button>  <nav id="mainNav">
+    <a href="#home">Home</a>
+    <a href="#siku">Siku ya Nani</a>
+    <a href="jamii.html">Jamii</a>
+    <a href="#about">About</a>
+    <a href="#students">Students</a>
+    <a href="#memories">Memories</a>
+    <a href="#teachers">Teachers</a>
+    <a href="#results">Results</a>
+    <a href="#join">Join</a>
+    <a class="nav-login" href="login.html">Login</a>
+  </nav></header><main><!-- ==================================
+     HERO SECTION
+=================================== --><section class="hero" id="home">  <div class="hero-glow"></div>  <div class="hero-content"><p class="eyebrow">
+  CHAPWA SECONDARY SCHOOL • TUNDUMA
+</p>
+
+<div class="crest">C<span>25</span></div>
+
+<h1>WELCOME TO <span>CHAPWA</span></h1>
+
+<p class="hero-sub">
+  CLASS OF <strong>2025</strong>
+  <i>•</i>
+  FORM FOUR LEAVERS
+</p>
+
+<p class="motto">
+  “Umoja Wetu, Kumbukumbu Zetu, Mafanikio Yetu.”
+</p>
+
+<div class="hero-actions">
+  <a class="btn gold" href="#students">Meet the Class</a>
+  <a class="btn outline" href="#memories">Explore Memories</a>
+</div>
+
+  </div>  <div class="hero-bottom">
+    <span>DETERMINED TO EXCEL</span>
+    <span>✦</span>
+    <span>ONCE A CHAPWAN, ALWAYS A CHAPWAN</span>
+  </div></section><section class="day-section birthday" id="birthday" hidden>
+  <h2>Happy <span>Birthday!</span></h2>
+  <div class="day-grid" id="birthdayGrid"></div>
+</section>
+
+<section class="section alt" id="news" hidden>
+  <div class="section-heading"><h2>Matangazo na <span>Matukio</span></h2></div>
+  <div class="achievement-grid" id="newsGrid"></div>
+</section>
+
+<!-- SIKU YA NANI: admin anapakia kupitia admin.html -->
+<section class="day-section" id="siku">
+  <h2 id="dayTitle">Siku ya <span>Nani?</span></h2>
+  <div class="day-grid" id="dayGrid">
+    <figure class="day-frame">
+      <div class="day-empty">Picha ya mtu wa siku itaonekana hapa.</div>
+    </figure>
+  </div>
+</section>
+
+<!-- ==================================
+     COUNTDOWN
+=================================== --><section class="count-section">  <div>
+    <p class="eyebrow">A NEW CHAPTER BEGINS</p><h2 id="countTitle">Countdown to <span>2027</span></h2>
+
+<p class="muted" id="countNote">
+  Tukiukaribisha mwaka mpya pamoja.
+</p>
+
+  </div>  <div class="count-area"><div class="countdown" id="countdown">
+
+  <div>
+    <b id="days">--</b>
+    <small>DAYS</small>
+  </div>
+
+  <div>
+    <b id="hours">--</b>
+    <small>HOURS</small>
+  </div>
+
+  <div>
+    <b id="minutes">--</b>
+    <small>MINUTES</small>
+  </div>
+
+  <div>
+    <b id="seconds">--</b>
+    <small>SECONDS</small>
+  </div>
+
+</div>
+
+<div class="analog-clock" aria-label="New Year countdown clock">
+
+  <span class="clock-number n12">12</span>
+  <span class="clock-number n3">3</span>
+  <span class="clock-number n6">6</span>
+  <span class="clock-number n9">9</span>
+
+  <span class="hand hour-hand" id="hourHand"></span>
+  <span class="hand minute-hand" id="minuteHand"></span>
+  <span class="hand second-hand" id="secondHand"></span>
+
+  <span class="clock-pin"></span>
+
+</div>
+
+  </div></section><!-- ==================================
+     ABOUT
+=================================== --><section class="section" id="about">  <div class="section-heading"><p class="eyebrow">OUR STORY</p>
+
+<h2>One Class. <span>One Family.</span></h2>
+
+<p class="muted">
+  Kumbukumbu zinazotuunganisha,
+  hata baada ya safari ya shule.
+</p>
+
+  </div>  <div class="about-grid"><div class="about-card">
+  <div class="big-icon">✦</div>
+  <h3>Umoja Wetu</h3>
+  <p>
+    Tulikutana kama wanafunzi, tukajenga urafiki
+    na kuwa familia moja ya Chapwa.
+  </p>
+</div>
+
+<div class="about-card">
+  <div class="big-icon">▣</div>
+  <h3>Kumbukumbu Zetu</h3>
+  <p>
+    Picha, matukio, ushindi na nyakati ambazo
+    zitaendelea kuwa sehemu ya historia yetu.
+  </p>
+</div>
+
+<div class="about-card">
+  <div class="big-icon">★</div>
+  <h3>Mafanikio Yetu</h3>
+  <p>
+    Kila mmoja ana safari yake.
+    Tunaendelea kuhamasishana kufikia ndoto zetu.
+  </p>
+</div>
+
+  </div></section><!-- ==================================
+     STUDENTS
+=================================== --><section class="section alt" id="students">  <div class="section-heading"><p class="eyebrow">THE CHAPWA FAMILY</p>
+
+<h2>Our <span>Students</span></h2>
+
+<p class="muted">
+  Wanachapwa waliothibitishwa wataonekana hapa.
+</p>
+
+  </div>  <div class="toolbar"><input
+  id="studentSearch"
+  type="search"
+  placeholder="Search student name..."
+>
+
+<a class="btn gold" href="register.html">
+  Create Your Profile
+</a>
+
+  </div>  <div class="leaders-grid"><article class="leader-card">
+
+  <span class="leader-label">
+    HEADBOY • CLASS OF 2025
+  </span>
+
+  <h3>MUSA MKUMBWA</h3>
+
+  <p>
+    Headboy wa Chapwa Secondary School Class of 2025.
+  </p>
+
+</article>
+
+<article class="leader-card">
+
+  <span class="leader-label">
+    HEADGIRL • CLASS OF 2025
+  </span>
+
+  <h3>PRISCA MGODE</h3>
+
+  <p>
+    Headgirl wa Chapwa Secondary School Class of 2025.
+  </p>
+
+</article>
+
+  </div>  <div class="section-heading student-subheading"><h2>Student <span>Profiles</span></h2>
+
+<p class="muted">
+  Wanachapwa waliothibitishwa wataonekana hapa.
+</p>
+
+  </div>  <div class="people-grid" id="studentGrid"><div class="empty-state">
+  Student profiles will appear here after admin approval.
+</div>
+
+  </div></section><!-- ==================================
+     MEMORIES
+=================================== --><section class="section" id="memories">  <div class="section-heading"><p class="eyebrow">THROUGH THE YEARS</p>
+
+<h2>Our <span>Memories</span></h2>
+
+<p class="muted">
+  Moments worth keeping forever.
+</p>
+
+  </div>  <div class="gallery-grid" id="galleryGrid"><article class="gallery-item">
+  <img data-fallback loading="lazy" data-photo="memory1" src="images/memory1.jpg" alt="Kumbukumbu za Chapwa">
+  <p><b>Kumbukumbu</b></p>
+</article>
+<article class="gallery-item">
+  <img data-fallback loading="lazy" data-photo="memory3" src="images/memory3.jpg" alt="Kumbukumbu za Chapwa">
+  <p><b>Kumbukumbu</b></p>
+</article>
+<article class="gallery-item">
+
+  <img
+    loading="lazy"
+    data-fallback data-photo="graduation" src="images/graduation.jpg"
+    alt="Chapwa Class of 2025 graduation"
+  >
+
+  <p>
+    <b>Graduation</b><br>
+    Graduation memories.
+  </p>
+
+</article>
+
+<article class="gallery-item">
+
+  <img
+    loading="lazy"
+    data-fallback data-photo="sports-day" src="images/sports-day.jpg"
+    alt="Chapwa sports day"
+  >
+
+  <p>
+    <b>Sports Day</b><br>
+    Our sports memories.
+  </p>
+
+</article>
+
+<article class="gallery-item">
+
+  <img
+    loading="lazy"
+    data-fallback data-photo="class-photo" src="images/class-photo.jpg"
+    alt="Chapwa Class of 2025"
+  >
+
+  <p>
+    <b>Class Photo</b><br>
+    One class, one family.
+  </p>
+
+</article>
+
+  </div></section><!-- ==================================
+     TEACHERS
+=================================== --><section class="section alt" id="teachers">  <div class="section-heading"><p class="eyebrow">WITH GRATITUDE</p>
+
+<h2>Our <span>Teachers</span></h2>
+
+<p class="muted">
+  Walimu na walezi waliokuwa sehemu ya safari yetu.
+</p>
+
+  </div>  <figure class="feature-teacher">
+    <img data-photo="peter-nkola" width="276" height="527" src="images/peter-nkola.jpg" alt="Peter Nkola, Academic Teacher">
+    <figcaption>
+      <h3>PETER NKOLA</h3>
+      <p>Academic Teacher</p>
+    </figcaption>
+  </figure>
+
+  <div class="people-grid teacher-grid" id="teacherGrid"><article class="person-card">
+  <img class="teacher-photo" data-fallback data-photo="teachers1" src="images/teachers1.jpg" alt="Chapwa teacher">
+  <h3>Walimu wa Chapwa</h3>
+  <p>With gratitude for your guidance.</p>
+</article>
+
+<article class="person-card">
+  <img class="teacher-photo" data-fallback data-photo="teachers2" src="images/teachers2.jpg" alt="Chapwa teacher">
+  <h3>Walimu wa Chapwa</h3>
+  <p>With gratitude for your guidance.</p>
+</article>
+
+<article class="person-card">
+  <img class="teacher-photo" data-fallback data-photo="teachers3" src="images/teachers3.jpg" alt="Chapwa teacher">
+  <h3>Walimu wa Chapwa</h3>
+  <p>With gratitude for your guidance.</p>
+</article>
+
+<article class="person-card">
+  <img class="teacher-photo" data-fallback data-photo="teachers4" src="images/teachers4.jpg" alt="Chapwa teacher">
+  <h3>Walimu wa Chapwa</h3>
+  <p>With gratitude for your guidance.</p>
+</article>
+
+<article class="person-card">
+  <img class="teacher-photo" data-fallback data-photo="teachers5" src="images/teachers5.jpg" alt="Chapwa teacher">
+  <h3>Walimu wa Chapwa</h3>
+  <p>With gratitude for your guidance.</p>
+</article>
+
+<article class="person-card">
+  <img class="teacher-photo" data-fallback data-photo="teachers6" src="images/teachers6.jpg" alt="Chapwa teacher">
+  <h3>Walimu wa Chapwa</h3>
+  <p>With gratitude for your guidance.</p>
+</article>
+
+<article class="person-card">
+  <img class="teacher-photo" data-fallback data-photo="teachers7" src="images/teachers7.jpg" alt="Chapwa teacher">
+  <h3>Walimu wa Chapwa</h3>
+  <p>With gratitude for your guidance.</p>
+</article>
+
+<article class="person-card">
+  <img class="teacher-photo" data-fallback data-photo="teachers8" src="images/teachers8.jpg" alt="Chapwa teacher">
+  <h3>Walimu wa Chapwa</h3>
+  <p>With gratitude for your guidance.</p>
+</article>
+
+  </div></section><!-- ==================================
+     RESULTS & WHATSAPP
+=================================== --><section class="section" id="results">  <div class="section-heading"><p class="eyebrow">OUR ACHIEVEMENTS</p>
+
+<h2>Results & <span>Achievements</span></h2>
+
+<p class="muted">
+  Taarifa na mafanikio yatakayowekwa na uongozi wa tovuti.
+</p>
+
+  </div>  <div id="resultsGrid" class="achievement-grid"><div class="empty-state">
+  No public achievements have been added yet.
+</div>
+
+  </div>  <div class="hero-actions results-actions"><a
+  class="btn gold"
+  href="https://onlinesys.necta.go.tz/results/2025/csee/results/s5677.htm"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  VIEW CSEE 2025 RESULTS ↗
+</a>
+
+<a
+  class="btn outline"
+  href="https://chat.whatsapp.com/FTgTx7JIMOe3gcdXlO9EYo?s=cl&p=a&iam=2"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  JOIN WHATSAPP GROUP ↗
+</a>
+
+  </div></section><!-- ==================================
+     JOIN COMMUNITY
+=================================== --><section class="join-section" id="join">  <p class="eyebrow">YOU ARE PART OF THE STORY</p>  <h2>HONGERENI <span>WANACHAPWA!</span></h2>  <p>
+    Fungua akaunti yako, jaza taarifa zako na subiri
+    idhini ya admin ili profile yako ionekane.
+  </p>  <a class="btn gold" id="joinButton" href="register.html">
+    Join the Community
+  </a>
+  <p id="joinLogin">Umeshajisajili? <a href="login.html">Login hapa</a></p></section>
+
+<section class="section alt">
+  <div class="section-heading"><h2>Jamii ya <span>Chapwa</span></h2>
+  <p class="muted">Kitabu cha majina, wako wapi sasa, mawasiliano, vipaji, salamu na maoni.</p></div>
+  <div class="hero-actions">
+    <a class="btn gold" href="jamii.html">Fungua Jamii</a>
+    <button type="button" class="btn outline" id="installApp" hidden>Weka kama App</button>
+  </div>
+  <p class="muted install-help">Kuweka kama app: fungua menu ya browser, kisha chagua "Add to Home screen".</p>
+</section></main><!-- ==================================
+     FOOTER
+=================================== --><footer>  <div class="footer-brand">
+    CHAPWA <span>CLASS OF 2025</span>
+  </div>  <p>
+    Umoja Wetu, Kumbukumbu Zetu, Mafanikio Yetu.
+  </p>  <small>
+    © <span id="year"></span>
+    CHAPWA SECONDARY SCHOOL CLASS OF 2025
+    • TUNDUMA, TANZANIA
+  </small>  <br>  <small class="creator-credit">
+    CREATED BY HBNSCARFACE
+  </small></footer><!-- ==================================
+     ORIGINAL WEBSITE SCRIPTS
+=================================== --><script src="js/site.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
